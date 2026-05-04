@@ -1,0 +1,74 @@
+/* Shay VanLandschoot */
+/* template areas */
+/* 5/4/26 */
+
+/* Reset rule */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Define CSS variables */
+:root {
+  --font-size: 16px;
+  --aquamarine: rgb(127, 255, 212);
+  --white: #fff;
+
+}
+
+#container{
+  display: grid;
+  width: 750px;
+  height: 600px;
+  margin: 0 auto;
+  background-color: gray;
+  gap: 5px;
+  grid-template-areas:
+  'header header header'
+  'aside content-1 content-1'
+  'aside content-2 content-3'
+  'footer footer footer'
+  ;
+}
+
+header{
+  grid-area: header;
+  background-color: blueviolet;
+  padding: 10px;
+}
+
+aside{
+  grid-area: aside;
+  background-color: lightgreen;
+  padding: 10px;
+}
+
+#content-1{
+  grid-area: content-1;
+  background-color: lightcoral;
+  padding: 10px;
+
+}
+
+#content-2{
+  grid-area: content-2;
+  background-color: palevioletred;
+  padding: 10px;
+
+}
+
+#content-3{
+  grid-area: content-3;
+  background-color: cornflowerblue;
+  padding: 10px;
+}
+
+footer{
+  grid-area: footer;
+  background-color: mediumvioletred;
+  padding: 10px;
+}
+
+
+
